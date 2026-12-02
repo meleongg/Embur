@@ -58,6 +58,7 @@
   "overrides": {
     "nanoid": "^3.3.18",
     "serialize-javascript": "^7.1.3",
-    "deepmerge": "npm:@stackline/deepmerge@1.1.2"
+    "deepmerge": "npm:@stackline/deepmerge@1.1.2",
+    "ws": "^8.23.0"
   }
 }
